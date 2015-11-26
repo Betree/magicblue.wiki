@@ -5,7 +5,8 @@
 3. handle: 0x0006, char properties: 0x02, char value handle: 0x0007, uuid: 00002a04-0000-1000-8000-00805f9b34fb
 
 4. handle: 0x000b, char properties: 0x04, char value handle: 0x000c, uuid: 0000ffe9-0000-1000-8000-00805f9b34fb
-Allow you to control the light and set the color. To do that, you must call the handle 0x000c with a value like 0x56 (magic number) followed by hexadecimal rgb color (like '\0x42\0xa1\0xc3')
+
+    Allow you to control the light and set the color. To do that, you must call the handle 0x000c with a value like 0x56 (magic number) followed by hexadecimal rgb color (like '\0x42\0xa1\0xc3')
 
 5. handle: 0x000e, char properties: 0x10, char value handle: 0x000f, uuid: 0000ffe4-0000-1000-8000-00805f9b34fb
 
