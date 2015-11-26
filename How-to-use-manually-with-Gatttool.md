@@ -1,3 +1,5 @@
+# HOW TO
+
 For this you'll need [Bluez](http://www.bluez.org/) with gatttool (normally installed with Bluez).
 Run gatttool --help to assert it is installed.
 
@@ -33,3 +35,7 @@ Run gatttool --help to assert it is installed.
             [CON][C7:17:1D:43:39:03][LE]> 
 
 You'll then be able to send commands to Magic Blue bulb from here. Type `help` to see a list of available commands.
+
+# Samples
+
+Change color : `char-write-req 0x000c 56FFFFFF` (replace FFFFFF by any hexadecimal color)
