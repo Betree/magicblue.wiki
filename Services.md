@@ -8,6 +8,7 @@ attr handle: 0x0009, end grp handle: 0x0009 uuid: 0000fff0-0000-1000-8000-00805f
 
 
 attr handle: 0x000a, end grp handle: 0x000c uuid: 0000ffe5-0000-1000-8000-00805f9b34fb
+
 This service allow you to control light and colors.
 You must call the handle 0x000c with a value like 0x56 (magic number) followed by hexadecimal rgb color
 
