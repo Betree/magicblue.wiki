@@ -38,4 +38,4 @@ You'll then be able to send commands to Magic Blue bulb from here. Type `help` t
 
 # Samples
 
-Change color : `char-write-req 0x000c 56FFFFFF` (replace FFFFFF by any hexadecimal color)
+Change color : `char-write-req 0x000c 56FFFFFF00f0aa` (replace FFFFFF by any hexadecimal color)
