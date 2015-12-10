@@ -52,7 +52,7 @@ To set one of these cycles, you can craft a handle as following:
 * [0x] - Uncertain, first digit is static. Can be changed but does not change bulb reaction
 * [xxxxxx] - Uncertain, seems random, could be a time stamp. Can be changed but does not change bulb reaction.
 
-A sample: `char-write-req 0x000c BB2603440A150722` will run a program that fades the bulb to red and back. 
+A sample: `char-write-req 0x000c BB2603440A150722` will run a program that fades the bulb from off to red and back again.
 
 Some PROGRAM TYPEs:
 * 25    Seven color fade
