@@ -55,12 +55,28 @@ To set one of these cycles, you can craft a handle as following:
 A sample: `char-write-req 0x000c BB2603440A150722` will run a program that fades the bulb from off to red and back again.
 
 Some PROGRAM TYPEs:
-* 25    Seven color fade
-* 26    Red fade
-* 27    Green fade
-* ...
-* 2F  Blue / Green crossfade
-...and you can just follow the list as seen in the MagicBlue app. 
+* 25: Seven color cross fade
+* 26: Red gradual change
+* 27: Green gradual change
+* 28: Blue gradual change
+* 29: Yellow gradual change
+* 2a: Cyan gradual change
+* 2b: Purple gradual change
+* 2c: White gradual change
+* 2d: Red, Green cross fade
+* 2e: Red blue cross fade
+* 2f: Green blue cross fade
+* 30: Seven color stobe flash
+* 31: Red strobe flash
+* 32: Green strobe flash
+* 33: Blue strobe flash
+* 34: Yellow strobe flash
+* 35: Cyan strobe flash
+* 36: Purple strobe flash
+* 37: White strobe flash
+* 38: Seven color jumping change
+
+
 
 SPEED
 * 01 - fastest
