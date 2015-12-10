@@ -39,3 +39,30 @@ You'll then be able to send commands to Magic Blue bulb from here. Type `help` t
 # Samples
 
 Change color : `char-write-req 0x000c 56FFFFFF00f0aa` (replace FFFFFF by any hexadecimal color)
+
+# "Functions"
+
+The MagicBlue app has a tab for a number of special functions, such as a strobe and a given color crossfade. Fortunelaty, these keep repeating after started. Unfortunately, the bulb only recognizes a static set, so we can't use this to crossfade specific colors. 
+
+To set one of these cycles, you can craft a handle as following:
+* [bb] - RUN PRESET PROGRAM. A code that tells the bulb to start a program
+* [..] - PROGRAM TYPE. A 2 digit hex that tells what program to run. See the list below
+* [..] - SPEED. A 2 digit hex from 01 and up that sets the speed for the program
+* [44] - Uncertain, seems static. Can be changed but does not change bulb reaction
+* [0x] - Uncertain, first digit is static. Can be changed but does not change bulb reaction
+* [xxxxxx] - Uncertain, seems random, could be a time stamp. Can be changed but does not change bulb reaction.
+
+A sample: `char-write-req 0x000c BB2603440A150722` will run a program that fades the bulb to red and back. 
+
+Some PROGRAM TYPEs:
+* 25    Seven color fade
+* 26    Red fade
+* 27    Green fade
+* ...
+* 2F  Blue / Green crossfade
+...and you can just follow the list as seen in the MagicBlue app. 
+
+SPEED
+* 01 - fastest
+* 20 - very slow (and goes slower still)
+
