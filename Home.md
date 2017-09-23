@@ -17,4 +17,4 @@ If you're looking for a better understanding of how this bulb works to implement
 
 ## Miscellaneous
 
-* [How to use manually with Gatttool](https://github.com/Betree/magicblue/wiki/How-to-use-manually-with-Gatttool)
+* [How to use manually with GATTTool](https://github.com/Betree/magicblue/wiki/How-to-use-manually-with-Gatttool)
